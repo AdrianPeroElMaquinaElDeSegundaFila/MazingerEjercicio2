@@ -5,6 +5,9 @@ import Mazinger
 
 # Añadir aquí las importaciones del armamento.
 import Planeador
+import FuegoPecho
+import PuñosFuera
+import RayosFotónicos
 
 # pygame setup
 pygame.init()
@@ -16,7 +19,12 @@ maz=Mazinger.Mazinger(screen)
 # Incorporar aquí el armamento con pares de líneas como éstos.
 planeador= Planeador.Planeador()
 maz.incorpora(planeador)
-
+fuegopecho= FuegoPecho.FuegoPecho()
+maz.incorpora(fuegopecho)
+puñosfuera= PuñosFuera.PuñosFuera()
+maz.incorpora(puñosfuera)
+rayosfotonicos= RayosFotónicos.RayosFotónicos()
+maz.incorpora(rayosfotonicos)
 
 while running:
     for event in pygame.event.get():
