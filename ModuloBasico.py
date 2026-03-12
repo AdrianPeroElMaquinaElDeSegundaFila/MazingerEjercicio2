@@ -8,6 +8,7 @@ import Planeador
 import FuegoPecho
 import PuñosFuera
 import RayosFotónicos
+import Alas
 
 # pygame setup
 pygame.init()
@@ -25,6 +26,8 @@ puñosfuera= PuñosFuera.PuñosFuera()
 maz.incorpora(puñosfuera)
 rayosfotonicos= RayosFotónicos.RayosFotónicos()
 maz.incorpora(rayosfotonicos)
+alas= Alas.Alas()
+maz.incorpora(alas)
 
 while running:
     for event in pygame.event.get():
